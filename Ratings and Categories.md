@@ -10,14 +10,12 @@
 - **Primary rating factors are story engagement, adaptation/execution quality, and presentation/style.**
 - **Strong ensemble / character chemistry is not a direct scoring factor, but often correlates with higher engagement and improved ratings.**
 
-Use this as a collaborative list to track watched anime, ratings, and notes.
-
 ## Prestige / High Craft Fantasy & Drama
 
 - **Mushoku Tensei: Jobless Reincarnation** — Watched — Rating: 9.0 — Notes: Strong character growth narrative, emotional depth, immersive worldbuilding, meaningful long-term development.
 - **Frieren: Beyond Journey's End** — Watched — Rating: 9.0 — Notes: Reflective emotional storytelling, melancholic atmosphere, subtle character writing, thematic depth.
 - **The Apothecary Diaries** — Watched — Rating: 8.5 — Notes: Strong character banter, clever interpersonal dynamics, mystery/intrigue, engaging romantic tension.
-- **Witch Hat Atelier** — In Progress — Rating: 8.0 (Tentative) — Notes: Strong visual/style appeal and promising fantasy atmosphere; currently tracking as a potentially high-tier fantasy favorite.
+- **Witch Hat Atelier** — In Progress — Rating: 8.5 (Tentative) — Notes: Strong visual/style appeal and promising fantasy atmosphere; currently tracking as a potentially high-tier fantasy favorite.
 - **Hell's Paradise** — Watched — Rating: 7.5 — Notes: Strong visual/action spectacle, darker tone, compelling mystery and world intrigue.
 
 ## Fantasy / Adventure / Progression Enjoyment
@@ -62,21 +60,16 @@ Use this as a collaborative list to track watched anime, ratings, and notes.
 
 - **Clevatess** — Watched — Rating: 5.0 — Notes: Enjoyable enough to continue, but weaker execution/engagement than favorites; above threshold yet not standout.
 - **Sentenced to Be a Hero** — Watched — Rating: ___ — Notes: Falls into gritty/serious fantasy niche; darker and harsher tone than most fantasy comfort/adventure shows.
-- **This Monster Wants to Eat Me** — Watched — Rating: 7.0 — Notes: Darker and more serious in tone; resonates more with gritty fantasy/drama than romance.
+- **This Monster Wants to Eat Me** — Watched — Rating: 7.0 — Notes: Darker and more serious in tone; Technically a yuri romance, it fits nicely with a slightly darker and more serious fantasy.
 - **Saga of Tanya the Evil** — Watched — Rating: 8.0 — Notes: Strong gritty military fantasy tone, ruthless protagonist, serious atmosphere and strategy appeal.
 - **Gate** — Watched — Rating: 7.0 — Notes: Enjoyable military/fantasy crossover with fun premise and entertaining world-interaction dynamics; solid engagement throughout.
 - **Cyberpunk: Edgerunners** — Watched — Rating: 8.0 — Notes: Stylish and emotionally intense sci-fi tragedy/drama with gritty atmosphere and strong visual identity; sad but cathartic emotional payoff.
-
-## Comfort / Cozy / High Rewatch Value
-
-- **Onimai: I'm Now Your Sister!** — Watched — Rating: 8.0 — Notes: Surprisingly heartfelt character growth, cozy comedy, charming interpersonal warmth. Extremely high rewatch value / comfort favorite.
-- **Miss Kobayashi's Dragon Maid** — Watched — Rating: 8.0 — Notes: Strong comfort-watch appeal, lovable cast, cozy found-family atmosphere, warm humor. Extremely high rewatch value / comfort favorite.
 
 ## Dynamic / Banter Romance
 
 - **Toradora!** — Watched — Rating: 8.5 — Notes: Strong emotional romcom payoff, excellent character chemistry, layered interpersonal drama, satisfying romantic development. Primarily a mood/romcom watch rather than prestige comparison.
 - **Higehiro: After Being Rejected, I Shaved and Took in a High School Runaway** — Watched — Rating: 7.0 — Notes: Emotionally-driven romantic drama/romcom with grounded interpersonal appeal.
-- **100 Girlfriends Who Really, Really, Really, Really, REALLY Love You** — Watched — Rating: 7.0 — Notes: High-energy absurd romcom fun; enjoyable when in the mood for over-the-top comedy.
+- **100 Girlfriends Who Really, Really, Really, Really, REALLY Love You** — Watched — Rating: 7.5 — Notes: High-energy absurd romcom fun; enjoyable when in the mood for over-the-top comedy.  Self-aware and genre-aware harem anime.
 - **My Dress-Up Darling** — Watched — Rating: 8.0 — Notes: Sweet chemistry, earnest romance, highly likable leads, warm supportive relationship dynamic. Primarily a mood/romcom watch rather than prestige comparison.
 - **We Never Learn: BOKUBEN** — Watched — Rating: 7.5 — Notes: Fun light romcom energy, enjoyable ensemble chemistry, satisfying comfort-watch romantic comedy. Primarily a mood/romcom watch rather than prestige comparison.
 - **TONIKAWA: Over the Moon for You** — Watched — Rating: 6.5 — Notes: Sweet and pleasant romance comfort-watch, but lighter impact overall than stronger romance favorites.
@@ -119,6 +112,8 @@ Use this as a collaborative list to track watched anime, ratings, and notes.
 
 ## Miscellaneous / Hard to Categorize
 
+- **Onimai: I'm Now Your Sister!** — Watched — Rating: 8.0 — Notes: Surprisingly heartfelt character growth, cozy comedy, charming interpersonal warmth.
+- **Miss Kobayashi's Dragon Maid** — Watched — Rating: 8.0 — Notes: Strong comfort-watch appeal, lovable cast, cozy found-family atmosphere, warm humor.
 - **Ruri's Rocks** — Watched — Rating: 5.5 — Notes: Cute and visually appealing with enjoyable ensemble/charm, but core premise felt more like a thinly veiled geology lesson and lacked rewatch pull.
 - **Horimiya** — Partially Watched — Rating: ___ — Notes: Enjoyed much of it, but certain relationship themes/dynamics were a significant turnoff.
 - **Spice and Wolf** — Watched — Rating: 7.0 — Notes: Enjoyed the mature chemistry/dialogue and atmosphere, though it did not land as strongly as top-tier favorites.
@@ -145,8 +140,3 @@ Use this as a collaborative list to track watched anime, ratings, and notes.
 - **I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too** — Watched — Rating: ___ — Would-Be Category: Worldbuilding / Systems Fantasy — Notes: Overly shallow power-fantasy/harem wish fulfillment without sufficient redeeming differentiation or depth.
 - **Dog & Scissors** — Watched — Rating: ___ — Would-Be Category: Mood / Novelty / Ecchi / Absurdist Fun — Notes: Premise felt actively stupid/unappealing, undermining any intended absurd/ecchi humor.
 - **Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?** — Watched — Rating: ___ — Would-Be Category: Mood / Novelty / Ecchi / Absurdist Fun — Notes: Premise/tone crossed into discomfort and failed to land as entertaining.
-
-### Personal Triggers / Incompatible
-
-- **Puella Magi Madoka Magica** — Partially Watched — Rating: N/A — Would-Be Category: Melancholic Whimsy / Prestige Adjacent — Notes: Appears potentially excellent, but triggered a trauma response and was too personally difficult to continue despite apparent quality.
-- **Working!!** — Watched — Rating: ___ — Notes: Ensemble-driven workplace comedy with especially fun cast chemistry and entertaining interpersonal dynamics; likely elevated by strong ensemble appeal.
