@@ -88,6 +88,7 @@ Use this as a collaborative list to track watched anime, ratings, and notes.
 - **Komi Can't Communicate** — Watched — Rating: 6.0 — Notes: Pleasant and enjoyable, though did not resonate especially strongly.
 - **The Dangers in My Heart** — Partially Watched — Rating: 5.5 — Notes: Cute and reasonably enjoyable, but felt somewhat too adolescent in tone; may revisit eventually.
 - **The Angel Next Door Spoils Me Rotten** — Watched — Rating: 7.0 — Notes: Cozy/cutesy romance comfort-watch with warm chemistry and gentle emotional appeal.
+- **A Galaxy Next Door** — Watched — Rating: 8.0 — Notes: Gentle romance elevated by strong family dynamics; the younger siblings feel like real characters rather than background props, and the cousin feels like she has a life outside the main household.
 - **An Archdemon's Dilemma: How to Love Your Elf Bride** — Watched — Rating: 6.0 — Notes: Cute fantasy romance with cozy appeal, though lighter overall impact than stronger romcom favorites.
 - **The Foolish Angel Dances with the Devil** — Watched — Rating: 7.5 — Notes: Strong playful romcom chemistry with supernatural flair and engaging character banter.
 - **The Invisible Man and His Soon-to-Be Wife** — Watched — Rating: 8.0 — Notes: Strong romantic chemistry and heartfelt sweetness with especially engaging relationship dynamic; standout tender romance entry.
